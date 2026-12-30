@@ -15,6 +15,8 @@
 - [Muse Score 4](https://musescore.org/)
 - [RaspberryPi Imager](https://github.com/raspberrypi/rpi-imager)
 - [Yubikey Manager](https://www.yubico.com/support/download/yubikey-manager/)
+- [UTM](https://getutm.app/)
+- [Tunnelblick](https://tunnelblick.net/)
 
 ### CLI APPS:
 - [dockutil](https://github.com/kcrawford/dockutil)
@@ -25,10 +27,14 @@
 ### AppStore Apps:
 - [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
 - [Bitwarden](https://apps.apple.com/us/app/bitwarden-password-manager/id1137397744)
+- [Brother iPrint&Scan](https://apps.apple.com/us/app/brother-iprint-scan/id382775642)
 
 ### Browser Plugins
 Chrome
-- Bitwarden
+- [Bitwarden](https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb)
+
+Firefox
+- [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/)
 
 ***
 
