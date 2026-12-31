@@ -19,10 +19,11 @@
       - wireshark
       
     cli_apps:
-      - dockutil
-      - iperf3
       - bash
       - check
+      - dockutil
+      - iperf3
+      - ykman
 
   tasks:
     - name: Ensure Homebrew is up-to-date
